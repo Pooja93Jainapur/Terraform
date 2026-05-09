@@ -1,0 +1,12 @@
+rg_name = "rg-terraform-dev"
+location = "West US 2"
+//sa_name = "stterraform"
+plan_name = "plan-terraform-dev"
+app_name = "app-terraform-dev"
+rg_name_2 = "re-second-terraform-dev"
+rg_count = 2
+keyvault_name = "kv-workspace2-2026-dev"
+// sql_server_name = "sql-server-dev-app"
+// sql_db_name = "inventory-db-dev"
+// sql_sku = "S0"
+kv_sku = "standard"
